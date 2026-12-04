@@ -239,3 +239,9 @@ see/
 首次使用外部服务时，可以在本机配置页亲自填写 Key；已有配置会复用，密钥存入系统凭据库。只为实际使用的外部服务配置；纯本地处理不需要 Key。页面需要 Node.js 22.18+ 与可用的系统凭据服务，业务运行仍使用原依赖。
 
 安装、状态检查、打开页面和带凭据运行的完整入口见[配置说明](see/references/api-key-setup.md)。页面保存与业务读取已经接通；不把 Key 发进聊天，也不自动迁移旧文件。
+## 延伸阅读
+
+如果想了解 Agent Skill 的结构与写法，可以参考 [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=see-skill-readme) 的相关指南：
+
+- [《从 0 到 1 了解什么是 Skill》](https://book.oiloil.org/articles/skill-guide?utm_source=github&utm_medium=referral&utm_campaign=see-skill-readme)
+- [《如何从 0 到 1 写一个好用的 Skill》](https://book.oiloil.org/articles/skill-dev-guide?utm_source=github&utm_medium=referral&utm_campaign=see-skill-readme)
